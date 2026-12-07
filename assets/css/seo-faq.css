@@ -1,0 +1,12 @@
+/* About + FAQ section (SEO) – matches the news theme */
+.seo-about { background: #ffffff; }
+.seo-about h1 { font-family: "Barlow", sans-serif; color: #051441; font-weight: 700; font-size: 34px; line-height: 1.25; margin-bottom: 18px; }
+.seo-about h2 { font-family: "Barlow", sans-serif; color: #051441; font-weight: 600; font-size: 22px; margin: 34px 0 18px; padding-left: 14px; border-left: 4px solid #ff2143; }
+.seo-about__lead { font-size: 17px; line-height: 30px; }
+.seo-about__list { padding-left: 18px; list-style: disc; }
+.seo-about__list li { color: #506172; font-size: 16px; line-height: 30px; }
+.seo-about a { color: #ff2143; }
+.seo-about a:hover { color: #051441; }
+.seo-faq__item { background: #f4f4f4; border-left: 4px solid #ff2143; padding: 18px 22px 4px; margin-bottom: 14px; }
+.seo-faq__item h3 { font-size: 19px; font-weight: 600; margin-bottom: 8px; }
+.seo-about__note { font-size: 14px; margin-top: 22px; }

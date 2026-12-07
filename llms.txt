@@ -1,0 +1,26 @@
+# News Website Template (HTML, CSS, Bootstrap)
+
+> Free, responsive news website / news portal template built with HTML, CSS, JavaScript and Bootstrap 4, with breaking-news ticker, story grids, video news, category, article, blog and contact pages; deployed by Abdullah Malik at Fluxwright.
+
+Static front-end template with sample stories (no CMS); the contact form sends real email through the Fluxwright mail relay. Stack: HTML5, CSS3/SCSS, Bootstrap 4, jQuery, Owl Carousel, Slick, Magnific Popup, WOW.js, HTML5 video. Original design: free Colorlib news template (CC BY 3.0). Hosted on Cloudflare Workers.
+
+## Pages
+
+- [News website template – home + FAQ](https://news-channel.fluxwright.co/): home page with ticker, story grids, video news and FAQ
+- [About Page](https://news-channel.fluxwright.co/about): About page from the news website template: newsroom story, services and team sections in a responsive Bootstrap 4 layout built with HTML, CSS and JavaScript.
+- [News Category Page Template (HTML/CSS)](https://news-channel.fluxwright.co/categori): Category page from the news website template: tabbed 'What's New' story grid with category filters and sidebar, built with HTML, CSS, Bootstrap and jQuery.
+- [News Article Page Template (HTML/CSS)](https://news-channel.fluxwright.co/latest_news): Article page from the news website template: single news story layout with images, quotes, share links and sidebar, built in HTML, CSS and Bootstrap 4.
+- [News Blog Page Template (HTML/CSS)](https://news-channel.fluxwright.co/blog): Blog page from the news website template: post list with dates, categories, search and sidebar widgets, built with HTML, CSS and Bootstrap 4. Free source.
+- [News Blog Post Page (HTML/CSS)](https://news-channel.fluxwright.co/blog_details): Blog post page from the news website template: article body, author box, comments and reply form with sidebar widgets, built in HTML, CSS and Bootstrap.
+- [Contact Page with Working Form](https://news-channel.fluxwright.co/contact): Contact page from the news website template: Bootstrap 4 contact form that sends real emails through the Fluxwright mail relay, plus address and info blocks.
+- [UI Elements Page](https://news-channel.fluxwright.co/elements): Elements page of the news website template: typography, buttons, lists, tables, forms and blockquotes styled for the theme. Copy-ready HTML and CSS.
+
+## Source
+
+- [Source code on GitHub](https://github.com/MalikAbdullahhh/News-Channel-Website)
+
+## About
+
+- Built by [Abdullah Malik](https://abdullahmalik.work), full-stack + AI developer and product designer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/))
+- Published by [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web apps and mobile apps
+- Original design: free news template by [Colorlib](https://colorlib.com) (CC BY 3.0)

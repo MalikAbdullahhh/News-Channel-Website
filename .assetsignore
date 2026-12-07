@@ -5,3 +5,9 @@ node_modules
 *.md
 wrangler.jsonc
 .assetsignore
+.wrangler
+.DS_Store
+vercel.json
+readme.txt
+*.php
+Doc
